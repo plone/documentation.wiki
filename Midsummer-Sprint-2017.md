@@ -12,7 +12,7 @@
 
 ### Other
 - Try to cleanup remove/fix more grok
-- Fix Papyrus for 5.1
+- [x]Fix Papyrus for 5.1
 - Move robot tests into own repository
 - [x] Merge open PR of the theme
 - Future of Papyrus
