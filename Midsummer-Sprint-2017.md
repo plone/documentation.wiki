@@ -14,6 +14,6 @@
 - Try to cleanup remove/fix more grok
 - Fix Papyrus for 5.1
 - Move robot tests into own repository
-- Merge open PR of the theme
+- [x] Merge open PR of the theme
 - Future of Papyrus
 - Faster and better docs releases, testing, deployment and hosting
